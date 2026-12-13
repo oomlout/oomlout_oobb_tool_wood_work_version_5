@@ -1,0 +1,999 @@
+bevel_depth: 0.5
+bevel_radius: 0.5
+bip_39_2_word_array:
+- claw
+- upper
+bip_39_2_word_no_space: clawupper
+bip_39_2_word_space: claw upper
+bip_39_2_word_underscore: claw_upper
+bip_39_3_word_array:
+- claw
+- upper
+- flower
+bip_39_3_word_no_space: clawupperflower
+bip_39_3_word_space: claw upper flower
+bip_39_3_word_underscore: claw_upper_flower
+bip_39_full_array:
+- claw
+- upper
+- flower
+- fantasy
+- rapid
+- voice
+- scheme
+- extend
+- indoor
+- camera
+- sound
+- fury
+bip_39_full_no_space: clawupperflowerfantasyrapidvoiceschemeextendindoorcamerasoundfury
+bip_39_full_space: claw upper flower fantasy rapid voice scheme extend indoor camera
+  sound fury
+bip_39_full_underscore: claw_upper_flower_fantasy_rapid_voice_scheme_extend_indoor_camera_sound_fury
+bit_clearance: 0.2
+collar_depth: 10
+collar_diameter: 20
+directory: parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm
+drill_bit_size: 2
+guide_depth: 6
+guide_size_diameter: 6
+id: oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm
+id_no_class: oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm
+id_no_size: oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm
+id_no_type: oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm
+id_oobb: oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm
+kwargs:
+  bevel_depth: 0.5
+  bevel_radius: 0.5
+  bit_clearance: 0.2
+  collar_depth: 10
+  collar_diameter: 20
+  drill_bit_size: 2
+  filter: ''
+  guide_depth: 6
+  guide_size_diameter: 6
+  modes:
+  - 3dpr
+  - 'true'
+  navigation: true
+  nut_side: right
+  oomp_mode: project
+  oomp_run: true
+  overwrite: true
+  resolution: 128
+  stl_only: true
+  taxonomy_1: oobb
+  taxonomy_2: tool
+  taxonomy_3: wood_working
+  taxonomy_4: drill
+  taxonomy_5: guide
+  taxonomy_6: 2_mm
+  taxonomy_7: 6_mm
+  taxonomy_8: 6_mm
+  thickness: 16
+  typ: all
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm
+md5: 2a1de166298b1feaf02a877304173f2f
+md5_10: 2a1de16629
+md5_10_upper: 2A1DE16629
+md5_5: 2a1de
+md5_5_upper: 2A1DE
+md5_6: 2a1de1
+md5_6_alpha: 1n5r5
+md5_6_alpha_upper: 1N5R5
+md5_6_upper: 2A1DE1
+modes: &id001
+- 3dpr
+- 'true'
+name: Oobb Tool Wood Working Drill Guide 2 Mm 6 Mm 6 Mm
+name_no_class: Oobb Tool Wood Working Drill Guide 2 Mm 6 Mm 6 Mm
+name_no_size: Oobb Tool Wood Working Drill Guide 2 Mm 6 Mm 6 Mm
+name_no_type: Oobb Tool Wood Working Drill Guide 2 Mm 6 Mm 6 Mm
+name_proper: Oobb Tool Wood Working Drill Guide 2 Mm 6 Mm 6 Mm
+name_space: oobb tool wood working drill guide 2 mm 6 mm 6 mm
+name_upper: OOBB TOOL WOOD WORKING DRILL GUIDE 2 MM 6 MM 6 MM
+nut_side: right
+oobb_details:
+  bevel_depth: 0.5
+  bevel_radius: 0.5
+  bit_clearance: 0.2
+  collar_depth: 10
+  collar_diameter: 20
+  drill_bit_size: 2
+  guide_depth: 6
+  guide_size_diameter: 6
+  modes: *id001
+  nut_side: right
+  oobb_type: drill_guide
+  resolution: 128
+  run_scad: true
+  run_solidcraft: false
+  stl_only: true
+  taxonomy_1: oobb
+  taxonomy_2: tool
+  taxonomy_3: wood_working
+  taxonomy_4: drill
+  taxonomy_5: guide
+  taxonomy_6: 2_mm
+  taxonomy_7: 6_mm
+  taxonomy_8: 6_mm
+  thickness: 16
+oobb_name: drill_guide
+oobb_type: drill_guide
+oomlout_ai_roboclick_1:
+  action_name: step_0_jinja_template_label_oomp.svg
+  actions:
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    dict_data:
+      bevel_depth: 0.5
+      bevel_radius: 0.5
+      bit_clearance: 0.2
+      collar_depth: 10
+      collar_diameter: 20
+      directory: parts\oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm
+      drill_bit_size: 2
+      guide_depth: 6
+      guide_size_diameter: 6
+      modes: &id002
+      - 3dpr
+      - 'true'
+      name: oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm
+      name_proper: Oobb Tool Wood Working Drill Guide 2 Mm 6 Mm 6 Mm
+      name_space: oobb tool wood working drill guide 2 mm 6 mm 6 mm
+      name_upper: OOBB TOOL WOOD WORKING DRILL GUIDE 2 MM 6 MM 6 MM
+      nut_side: right
+      oobb_details:
+        bevel_depth: 0.5
+        bevel_radius: 0.5
+        bit_clearance: 0.2
+        collar_depth: 10
+        collar_diameter: 20
+        drill_bit_size: 2
+        guide_depth: 6
+        guide_size_diameter: 6
+        modes: *id002
+        nut_side: right
+        oobb_type: drill_guide
+        resolution: 128
+        run_scad: true
+        run_solidcraft: false
+        stl_only: true
+        taxonomy_1: oobb
+        taxonomy_2: tool
+        taxonomy_3: wood_working
+        taxonomy_4: drill
+        taxonomy_5: guide
+        taxonomy_6: 2_mm
+        taxonomy_7: 6_mm
+        taxonomy_8: 6_mm
+        thickness: 16
+      oobb_type: drill_guide
+      resolution: 128
+      stl_only: true
+      taxonomy_1: oobb
+      taxonomy_10: ''
+      taxonomy_11: ''
+      taxonomy_12: ''
+      taxonomy_13: ''
+      taxonomy_14: ''
+      taxonomy_15: ''
+      taxonomy_2: tool
+      taxonomy_3: wood_working
+      taxonomy_4: drill
+      taxonomy_5: guide
+      taxonomy_6: 2_mm
+      taxonomy_7: 6_mm
+      taxonomy_8: 6_mm
+      taxonomy_9: ''
+      thickness: 16
+      url_chat: ''
+    dict_data_files: {}
+    dict_data_files_exists: {}
+    file_output: label_oomp.svg
+    file_template: C:\gh\oomlout_oobb_tool_wood_work_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+    search_and_replace: []
+  file_test: ''
+  retries_until_complete: 0
+oomp_key: oomp_oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm
+project_name: C:\gh\oomlout_oobb_tool_wood_work_version_5
+resolution: 128
+stl_only: true
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Oobb
+taxonomy_1_first_letter: o
+taxonomy_1_first_letter_upper: O
+taxonomy_1_length_1: o
+taxonomy_1_length_2: oo
+taxonomy_1_length_3: oob
+taxonomy_1_length_4: oobb
+taxonomy_1_length_5: oobb
+taxonomy_1_upper: OOBB
+taxonomy_1_upper_length_1: O
+taxonomy_1_upper_length_2: OO
+taxonomy_1_upper_length_3: OOB
+taxonomy_1_upper_length_4: OOBB
+taxonomy_1_upper_length_5: OOBB
+taxonomy_2: tool
+taxonomy_2_capital: Tool
+taxonomy_2_first_letter: t
+taxonomy_2_first_letter_upper: T
+taxonomy_2_length_1: t
+taxonomy_2_length_2: to
+taxonomy_2_length_3: too
+taxonomy_2_length_4: tool
+taxonomy_2_length_5: tool
+taxonomy_2_upper: TOOL
+taxonomy_2_upper_length_1: T
+taxonomy_2_upper_length_2: TO
+taxonomy_2_upper_length_3: TOO
+taxonomy_2_upper_length_4: TOOL
+taxonomy_2_upper_length_5: TOOL
+taxonomy_3: wood_working
+taxonomy_3_capital: Wood Working
+taxonomy_3_first_letter: w
+taxonomy_3_first_letter_upper: W
+taxonomy_3_length_1: w
+taxonomy_3_length_2: wo
+taxonomy_3_length_3: woo
+taxonomy_3_length_4: wood
+taxonomy_3_length_5: wood_
+taxonomy_3_upper: WOOD_WORKING
+taxonomy_3_upper_length_1: W
+taxonomy_3_upper_length_2: WO
+taxonomy_3_upper_length_3: WOO
+taxonomy_3_upper_length_4: WOOD
+taxonomy_3_upper_length_5: WOOD_
+taxonomy_4: drill
+taxonomy_4_capital: Drill
+taxonomy_4_first_letter: d
+taxonomy_4_first_letter_upper: D
+taxonomy_4_length_1: d
+taxonomy_4_length_2: dr
+taxonomy_4_length_3: dri
+taxonomy_4_length_4: dril
+taxonomy_4_length_5: drill
+taxonomy_4_upper: DRILL
+taxonomy_4_upper_length_1: D
+taxonomy_4_upper_length_2: DR
+taxonomy_4_upper_length_3: DRI
+taxonomy_4_upper_length_4: DRIL
+taxonomy_4_upper_length_5: DRILL
+taxonomy_5: guide
+taxonomy_5_capital: Guide
+taxonomy_5_first_letter: g
+taxonomy_5_first_letter_upper: G
+taxonomy_5_length_1: g
+taxonomy_5_length_2: gu
+taxonomy_5_length_3: gui
+taxonomy_5_length_4: guid
+taxonomy_5_length_5: guide
+taxonomy_5_upper: GUIDE
+taxonomy_5_upper_length_1: G
+taxonomy_5_upper_length_2: GU
+taxonomy_5_upper_length_3: GUI
+taxonomy_5_upper_length_4: GUID
+taxonomy_5_upper_length_5: GUIDE
+taxonomy_6: 2_mm
+taxonomy_6_capital: 2 mm
+taxonomy_6_first_letter: '2'
+taxonomy_6_first_letter_upper: '2'
+taxonomy_6_length_1: '2'
+taxonomy_6_length_2: '2_'
+taxonomy_6_length_3: 2_m
+taxonomy_6_length_4: 2_mm
+taxonomy_6_length_5: 2_mm
+taxonomy_6_upper: 2_MM
+taxonomy_6_upper_length_1: '2'
+taxonomy_6_upper_length_2: '2_'
+taxonomy_6_upper_length_3: 2_M
+taxonomy_6_upper_length_4: 2_MM
+taxonomy_6_upper_length_5: 2_MM
+taxonomy_7: 6_mm
+taxonomy_7_capital: 6 mm
+taxonomy_7_first_letter: '6'
+taxonomy_7_first_letter_upper: '6'
+taxonomy_7_length_1: '6'
+taxonomy_7_length_2: '6_'
+taxonomy_7_length_3: 6_m
+taxonomy_7_length_4: 6_mm
+taxonomy_7_length_5: 6_mm
+taxonomy_7_upper: 6_MM
+taxonomy_7_upper_length_1: '6'
+taxonomy_7_upper_length_2: '6_'
+taxonomy_7_upper_length_3: 6_M
+taxonomy_7_upper_length_4: 6_MM
+taxonomy_7_upper_length_5: 6_MM
+taxonomy_8: 6_mm
+taxonomy_8_capital: 6 mm
+taxonomy_8_first_letter: '6'
+taxonomy_8_first_letter_upper: '6'
+taxonomy_8_length_1: '6'
+taxonomy_8_length_2: '6_'
+taxonomy_8_length_3: 6_m
+taxonomy_8_length_4: 6_mm
+taxonomy_8_length_5: 6_mm
+taxonomy_8_upper: 6_MM
+taxonomy_8_upper_length_1: '6'
+taxonomy_8_upper_length_2: '6_'
+taxonomy_8_upper_length_3: 6_M
+taxonomy_8_upper_length_4: 6_MM
+taxonomy_8_upper_length_5: 6_MM
+taxonomy_9: ''
+thickness: 16
+thing:
+  bevel_depth: 0.5
+  bevel_radius: 0.5
+  bip_39_2_word_array:
+  - claw
+  - upper
+  bip_39_2_word_no_space: clawupper
+  bip_39_2_word_space: claw upper
+  bip_39_2_word_underscore: claw_upper
+  bip_39_3_word_array:
+  - claw
+  - upper
+  - flower
+  bip_39_3_word_no_space: clawupperflower
+  bip_39_3_word_space: claw upper flower
+  bip_39_3_word_underscore: claw_upper_flower
+  bip_39_full_array:
+  - claw
+  - upper
+  - flower
+  - fantasy
+  - rapid
+  - voice
+  - scheme
+  - extend
+  - indoor
+  - camera
+  - sound
+  - fury
+  bip_39_full_no_space: clawupperflowerfantasyrapidvoiceschemeextendindoorcamerasoundfury
+  bip_39_full_space: claw upper flower fantasy rapid voice scheme extend indoor camera
+    sound fury
+  bip_39_full_underscore: claw_upper_flower_fantasy_rapid_voice_scheme_extend_indoor_camera_sound_fury
+  bit_clearance: 0.2
+  classification: oobb
+  collar_depth: 10
+  collar_diameter: 20
+  color: ''
+  components:
+  - - depth: 10
+      h: 10
+      inclusion: laser
+      pos: &id003
+      - 0
+      - 0
+      - 0.0
+      r: 10.0
+      radius: 10.0
+      shape: cylinder
+      type: positive
+    - depth: 10
+      h: 10
+      inclusion: 3dpr
+      pos: *id003
+      r: 10.0
+      shape: cylinder
+      type: positive
+    - depth: 10
+      h: 10
+      inclusion: 'true'
+      pos: *id003
+      r: 10.0
+      shape: cylinder
+      type: positive
+  - - depth: 5.6
+      h: 5.6
+      inclusion: laser
+      pos: &id004
+      - 0
+      - 0
+      - 9.9
+      r: 3.0
+      radius: 3.0
+      shape: cylinder
+      type: positive
+    - depth: 5.6
+      h: 5.6
+      inclusion: 3dpr
+      pos: *id004
+      r: 3.0
+      shape: cylinder
+      type: positive
+    - depth: 5.6
+      h: 5.6
+      inclusion: 'true'
+      pos: *id004
+      r: 3.0
+      shape: cylinder
+      type: positive
+  - - depth: 0.5
+      h: 0.5
+      inclusion: laser
+      pos: &id005
+      - 0
+      - 0
+      - 15.5
+      r1: 3.0
+      r2: 2.5
+      radius_1: 3.0
+      radius_2: 2.5
+      shape: cylinder
+      type: positive
+    - depth: 0.5
+      h: 0.5
+      inclusion: 3dpr
+      pos: *id005
+      r1: 3.0
+      r2: 2.5
+      radius_1: 3.0
+      radius_2: 2.5
+      shape: cylinder
+      type: positive
+    - depth: 0.5
+      h: 0.5
+      inclusion: 'true'
+      pos: *id005
+      r1: 3.0
+      r2: 2.5
+      radius_1: 3.0
+      radius_2: 2.5
+      shape: cylinder
+      type: positive
+  - - depth: 10.1
+      h: 10.1
+      inclusion: laser
+      pos:
+      - 0
+      - 0
+      - 5.0
+      r: 1.5
+      rot:
+      - 0
+      - 90
+      - 0
+      shape: cylinder
+      type: negative
+    - depth: 10.1
+      h: 10.1
+      inclusion: 3dpr
+      pos:
+      - 0
+      - 0
+      - 5.0
+      r: 1.8
+      rot:
+      - 0
+      - 90
+      - 0
+      shape: cylinder
+      type: negative
+    - depth: 10.1
+      h: 10.1
+      inclusion: 'true'
+      pos:
+      - 0
+      - 0
+      - 5.0
+      r: 1.5
+      rot:
+      - 0
+      - 90
+      - 0
+      shape: cylinder
+      type: negative
+  - - depth: 16.2
+      h: 16.2
+      inclusion: 3dpr
+      pos:
+      - 0
+      - 0
+      - -0.1
+      r: 1.1
+      shape: cylinder
+      type: negative
+  - - objects:
+      - - - clearance: side
+            depth: 3
+            inclusion: 3dpr
+            pos:
+            - 0
+            - -2.9981799479017264
+            - -1.5
+            shape: cube
+            sides: 6
+            size:
+            - 10.1
+            - 5.996359895803453
+            - 3
+            type: positive
+      - clearance: side
+        depth: 3
+        height: 3
+        inclusion: 3dpr
+        pos:
+        - 0
+        - 0
+        - -1.5
+        r: 3.4619999999999997
+        shape: polyg
+        sides: 6
+        type: positive
+      pos:
+      - 5.5
+      - 0
+      - 5.0
+      rot:
+      - 90
+      - 0
+      - -90
+      type: rotation
+      typetype: negative
+  - - depth: 16.2
+      h: 16.2
+      inclusion: 'true'
+      pos:
+      - 0
+      - 0
+      - -0.1
+      r: 1.0
+      shape: cylinder
+      type: negative
+  - - objects:
+      - - - clearance: side
+            depth: 2.5
+            inclusion: 'true'
+            pos:
+            - 0
+            - -2.7483316189099156
+            - -1.25
+            shape: cube
+            sides: 6
+            size:
+            - 10.1
+            - 5.496663237819831
+            - 2.5
+            type: positive
+      - clearance: side
+        depth: 2.5
+        height: 2.5
+        inclusion: 'true'
+        pos:
+        - 0
+        - 0
+        - -1.25
+        r: 3.1734999999999998
+        shape: polyg
+        sides: 6
+        type: positive
+      pos:
+      - 5.5
+      - 0
+      - 5.0
+      rot:
+      - 90
+      - 0
+      - -90
+      type: rotation
+      typetype: negative
+  components_objects:
+  - depth: 10
+    pos:
+    - 0
+    - 0
+    - 0
+    radius: 10.0
+    shape: oobb_cylinder
+    type: positive
+    zz: bottom
+  - depth: 5.6
+    pos:
+    - 0
+    - 0
+    - 9.9
+    radius: 3.0
+    shape: oobb_cylinder
+    type: positive
+    zz: bottom
+  - depth: 0.5
+    pos:
+    - 0
+    - 0
+    - 15.5
+    radius_1: 3.0
+    radius_2: 2.5
+    shape: oobb_cylinder
+    type: positive
+    zz: bottom
+  - depth: 10.1
+    pos:
+    - 0
+    - 0
+    - 5.0
+    radius_name: m3
+    rot:
+    - 0
+    - 90
+    - 0
+    shape: oobb_hole
+    type: negative
+  - depth: 16.2
+    mode: 3dpr
+    pos:
+    - 0
+    - 0
+    - -0.1
+    radius: 1.1
+    shape: oobb_hole
+    type: negative
+  - clearance: side
+    clearance_side_length: 10.1
+    depth: 3
+    mode: 3dpr
+    pos:
+    - 5.5
+    - 0
+    - 5.0
+    radius_name: m3
+    rot:
+    - 90
+    - 0
+    - -90
+    shape: oobb_nut
+    type: negative
+    zz: middle
+  - depth: 16.2
+    mode: 'true'
+    pos:
+    - 0
+    - 0
+    - -0.1
+    radius: 1.0
+    shape: oobb_hole
+    type: negative
+  - clearance: side
+    clearance_side_length: 10.1
+    depth: 2.5
+    mode: 'true'
+    pos:
+    - 5.5
+    - 0
+    - 5.0
+    radius_name: m3
+    rot:
+    - 90
+    - 0
+    - -90
+    shape: oobb_nut
+    type: negative
+    zz: middle
+  components_string:
+  - oobb_cylinder_shape_positive_type_10_depth_bottom_zz_10.0_radius
+  - oobb_cylinder_shape_positive_type_5.6_depth_0_0_9.9_pos_bottom_zz_3.0_radius
+  - oobb_cylinder_shape_positive_type_0.5_depth_0_0_15.5_pos_bottom_zz_3.0_radius_1_2.5_radius_2
+  - oobb_hole_shape_negative_type_m3_radius_name_10.1_depth_0_0_5.0_pos_0_90_0_rot
+  - oobb_hole_shape_negative_type_16.2_depth_0_0_-0.1_pos_3dpr_mode_1.1_radius
+  - oobb_nut_shape_negative_type_m3_radius_name_3_depth_5.5_0_5.0_pos_3dpr_mode_90_0_-90_rot_middle_zz_side_clearance_10.1_clearance_side_length
+  - oobb_hole_shape_negative_type_16.2_depth_0_0_-0.1_pos_true_mode_1.0_radius
+  - oobb_nut_shape_negative_type_m3_radius_name_2.5_depth_5.5_0_5.0_pos_true_mode_90_0_-90_rot_middle_zz_side_clearance_10.1_clearance_side_length
+  description: default drill guide 0x0x16
+  description_extra: ''
+  description_main: 16_mm_depth
+  directory: parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm
+  drill_bit_size: 2
+  guide_depth: 6
+  guide_size_diameter: 6
+  id: oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm
+  id_no_class: oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm
+  id_no_size: oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm
+  id_no_type: oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm
+  kwargs:
+    bevel_depth: 0.5
+    bevel_radius: 0.5
+    bit_clearance: 0.2
+    collar_depth: 10
+    collar_diameter: 20
+    drill_bit_size: 2
+    filter: ''
+    guide_depth: 6
+    guide_size_diameter: 6
+    modes:
+    - 3dpr
+    - 'true'
+    navigation: true
+    nut_side: right
+    oomp_mode: project
+    oomp_run: true
+    overwrite: true
+    resolution: 128
+    save_type: all
+    stl_only: true
+    taxonomy_1: oobb
+    taxonomy_2: tool
+    taxonomy_3: wood_working
+    taxonomy_4: drill
+    taxonomy_5: guide
+    taxonomy_6: 2_mm
+    taxonomy_7: 6_mm
+    taxonomy_8: 6_mm
+    thickness: 16
+    typ: all
+  link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm
+  link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm
+  link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm
+  manufacturer: ''
+  md5: 2a1de166298b1feaf02a877304173f2f
+  md5_10: 2a1de16629
+  md5_10_upper: 2A1DE16629
+  md5_5: 2a1de
+  md5_5_upper: 2A1DE
+  md5_6: 2a1de1
+  md5_6_alpha: 1n5r5
+  md5_6_alpha_upper: 1N5R5
+  md5_6_upper: 2A1DE1
+  modes: &id006
+  - 3dpr
+  - 'true'
+  name: Oobb Tool Wood Working Drill Guide 2 Mm 6 Mm 6 Mm
+  name_no_class: Oobb Tool Wood Working Drill Guide 2 Mm 6 Mm 6 Mm
+  name_no_size: Oobb Tool Wood Working Drill Guide 2 Mm 6 Mm 6 Mm
+  name_no_type: Oobb Tool Wood Working Drill Guide 2 Mm 6 Mm 6 Mm
+  name_proper: Oobb Tool Wood Working Drill Guide 2 Mm 6 Mm 6 Mm
+  name_short: 'Default Drill Guide 16 '
+  name_space: oobb tool wood working drill guide 2 mm 6 mm 6 mm
+  name_text: Oobb Part Default Drill Guide 16 mm Depth
+  name_upper: OOBB TOOL WOOD WORKING DRILL GUIDE 2 MM 6 MM 6 MM
+  nut_side: right
+  oobb_details:
+    bevel_depth: 0.5
+    bevel_radius: 0.5
+    bit_clearance: 0.2
+    collar_depth: 10
+    collar_diameter: 20
+    drill_bit_size: 2
+    guide_depth: 6
+    guide_size_diameter: 6
+    modes: *id006
+    nut_side: right
+    oobb_type: drill_guide
+    resolution: 128
+    run_scad: true
+    run_solidcraft: false
+    stl_only: true
+    taxonomy_1: oobb
+    taxonomy_2: tool
+    taxonomy_3: wood_working
+    taxonomy_4: drill
+    taxonomy_5: guide
+    taxonomy_6: 2_mm
+    taxonomy_7: 6_mm
+    taxonomy_8: 6_mm
+    thickness: 16
+  oobb_name: drill_guide
+  oobb_type: drill_guide
+  oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    - command: text_jinja_template
+      convert_to_pdf: false
+      convert_to_png: false
+      dict_data:
+        bevel_depth: 0.5
+        bevel_radius: 0.5
+        bit_clearance: 0.2
+        collar_depth: 10
+        collar_diameter: 20
+        directory: parts\oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm
+        drill_bit_size: 2
+        guide_depth: 6
+        guide_size_diameter: 6
+        modes: &id007
+        - 3dpr
+        - 'true'
+        name: oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm
+        name_proper: Oobb Tool Wood Working Drill Guide 2 Mm 6 Mm 6 Mm
+        name_space: oobb tool wood working drill guide 2 mm 6 mm 6 mm
+        name_upper: OOBB TOOL WOOD WORKING DRILL GUIDE 2 MM 6 MM 6 MM
+        nut_side: right
+        oobb_details:
+          bevel_depth: 0.5
+          bevel_radius: 0.5
+          bit_clearance: 0.2
+          collar_depth: 10
+          collar_diameter: 20
+          drill_bit_size: 2
+          guide_depth: 6
+          guide_size_diameter: 6
+          modes: *id007
+          nut_side: right
+          oobb_type: drill_guide
+          resolution: 128
+          run_scad: true
+          run_solidcraft: false
+          stl_only: true
+          taxonomy_1: oobb
+          taxonomy_2: tool
+          taxonomy_3: wood_working
+          taxonomy_4: drill
+          taxonomy_5: guide
+          taxonomy_6: 2_mm
+          taxonomy_7: 6_mm
+          taxonomy_8: 6_mm
+          thickness: 16
+        oobb_type: drill_guide
+        resolution: 128
+        stl_only: true
+        taxonomy_1: oobb
+        taxonomy_10: ''
+        taxonomy_11: ''
+        taxonomy_12: ''
+        taxonomy_13: ''
+        taxonomy_14: ''
+        taxonomy_15: ''
+        taxonomy_2: tool
+        taxonomy_3: wood_working
+        taxonomy_4: drill
+        taxonomy_5: guide
+        taxonomy_6: 2_mm
+        taxonomy_7: 6_mm
+        taxonomy_8: 6_mm
+        taxonomy_9: ''
+        thickness: 16
+        url_chat: ''
+      dict_data_files: {}
+      dict_data_files_exists: {}
+      file_output: label_oomp.svg
+      file_template: C:\gh\oomlout_oobb_tool_wood_work_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+      search_and_replace: []
+    file_test: ''
+    retries_until_complete: 0
+  oomp_key: oomp_oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm
+  part_number: ''
+  resolution: 128
+  short_name: ''
+  size: default_drill_guide
+  stl_only: true
+  taxonomy_1: oobb
+  taxonomy_10: ''
+  taxonomy_11: ''
+  taxonomy_12: ''
+  taxonomy_13: ''
+  taxonomy_14: ''
+  taxonomy_15: ''
+  taxonomy_1_capital: Oobb
+  taxonomy_1_first_letter: o
+  taxonomy_1_first_letter_upper: O
+  taxonomy_1_length_1: o
+  taxonomy_1_length_2: oo
+  taxonomy_1_length_3: oob
+  taxonomy_1_length_4: oobb
+  taxonomy_1_length_5: oobb
+  taxonomy_1_upper: OOBB
+  taxonomy_1_upper_length_1: O
+  taxonomy_1_upper_length_2: OO
+  taxonomy_1_upper_length_3: OOB
+  taxonomy_1_upper_length_4: OOBB
+  taxonomy_1_upper_length_5: OOBB
+  taxonomy_2: tool
+  taxonomy_2_capital: Tool
+  taxonomy_2_first_letter: t
+  taxonomy_2_first_letter_upper: T
+  taxonomy_2_length_1: t
+  taxonomy_2_length_2: to
+  taxonomy_2_length_3: too
+  taxonomy_2_length_4: tool
+  taxonomy_2_length_5: tool
+  taxonomy_2_upper: TOOL
+  taxonomy_2_upper_length_1: T
+  taxonomy_2_upper_length_2: TO
+  taxonomy_2_upper_length_3: TOO
+  taxonomy_2_upper_length_4: TOOL
+  taxonomy_2_upper_length_5: TOOL
+  taxonomy_3: wood_working
+  taxonomy_3_capital: Wood Working
+  taxonomy_3_first_letter: w
+  taxonomy_3_first_letter_upper: W
+  taxonomy_3_length_1: w
+  taxonomy_3_length_2: wo
+  taxonomy_3_length_3: woo
+  taxonomy_3_length_4: wood
+  taxonomy_3_length_5: wood_
+  taxonomy_3_upper: WOOD_WORKING
+  taxonomy_3_upper_length_1: W
+  taxonomy_3_upper_length_2: WO
+  taxonomy_3_upper_length_3: WOO
+  taxonomy_3_upper_length_4: WOOD
+  taxonomy_3_upper_length_5: WOOD_
+  taxonomy_4: drill
+  taxonomy_4_capital: Drill
+  taxonomy_4_first_letter: d
+  taxonomy_4_first_letter_upper: D
+  taxonomy_4_length_1: d
+  taxonomy_4_length_2: dr
+  taxonomy_4_length_3: dri
+  taxonomy_4_length_4: dril
+  taxonomy_4_length_5: drill
+  taxonomy_4_upper: DRILL
+  taxonomy_4_upper_length_1: D
+  taxonomy_4_upper_length_2: DR
+  taxonomy_4_upper_length_3: DRI
+  taxonomy_4_upper_length_4: DRIL
+  taxonomy_4_upper_length_5: DRILL
+  taxonomy_5: guide
+  taxonomy_5_capital: Guide
+  taxonomy_5_first_letter: g
+  taxonomy_5_first_letter_upper: G
+  taxonomy_5_length_1: g
+  taxonomy_5_length_2: gu
+  taxonomy_5_length_3: gui
+  taxonomy_5_length_4: guid
+  taxonomy_5_length_5: guide
+  taxonomy_5_upper: GUIDE
+  taxonomy_5_upper_length_1: G
+  taxonomy_5_upper_length_2: GU
+  taxonomy_5_upper_length_3: GUI
+  taxonomy_5_upper_length_4: GUID
+  taxonomy_5_upper_length_5: GUIDE
+  taxonomy_6: 2_mm
+  taxonomy_6_capital: 2 mm
+  taxonomy_6_first_letter: '2'
+  taxonomy_6_first_letter_upper: '2'
+  taxonomy_6_length_1: '2'
+  taxonomy_6_length_2: '2_'
+  taxonomy_6_length_3: 2_m
+  taxonomy_6_length_4: 2_mm
+  taxonomy_6_length_5: 2_mm
+  taxonomy_6_upper: 2_MM
+  taxonomy_6_upper_length_1: '2'
+  taxonomy_6_upper_length_2: '2_'
+  taxonomy_6_upper_length_3: 2_M
+  taxonomy_6_upper_length_4: 2_MM
+  taxonomy_6_upper_length_5: 2_MM
+  taxonomy_7: 6_mm
+  taxonomy_7_capital: 6 mm
+  taxonomy_7_first_letter: '6'
+  taxonomy_7_first_letter_upper: '6'
+  taxonomy_7_length_1: '6'
+  taxonomy_7_length_2: '6_'
+  taxonomy_7_length_3: 6_m
+  taxonomy_7_length_4: 6_mm
+  taxonomy_7_length_5: 6_mm
+  taxonomy_7_upper: 6_MM
+  taxonomy_7_upper_length_1: '6'
+  taxonomy_7_upper_length_2: '6_'
+  taxonomy_7_upper_length_3: 6_M
+  taxonomy_7_upper_length_4: 6_MM
+  taxonomy_7_upper_length_5: 6_MM
+  taxonomy_8: 6_mm
+  taxonomy_8_capital: 6 mm
+  taxonomy_8_first_letter: '6'
+  taxonomy_8_first_letter_upper: '6'
+  taxonomy_8_length_1: '6'
+  taxonomy_8_length_2: '6_'
+  taxonomy_8_length_3: 6_m
+  taxonomy_8_length_4: 6_mm
+  taxonomy_8_length_5: 6_mm
+  taxonomy_8_upper: 6_MM
+  taxonomy_8_upper_length_1: '6'
+  taxonomy_8_upper_length_2: '6_'
+  taxonomy_8_upper_length_3: 6_M
+  taxonomy_8_upper_length_4: 6_MM
+  taxonomy_8_upper_length_5: 6_MM
+  taxonomy_9: ''
+  thickness: 16
+  thickness_mm: 16
+  type: part
+  url_chat: ''
+url_chat: ''

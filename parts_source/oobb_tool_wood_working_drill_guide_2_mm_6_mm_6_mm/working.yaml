@@ -1,0 +1,56 @@
+bevel_depth: 0.5
+bevel_radius: 0.5
+bit_clearance: 0.2
+collar_depth: 10
+collar_diameter: 20
+drill_bit_size: 2
+guide_depth: 6
+guide_size_diameter: 6
+modes: &id001
+- 3dpr
+- 'true'
+nut_side: right
+oobb_details:
+  bevel_depth: 0.5
+  bevel_radius: 0.5
+  bit_clearance: 0.2
+  collar_depth: 10
+  collar_diameter: 20
+  drill_bit_size: 2
+  guide_depth: 6
+  guide_size_diameter: 6
+  modes: *id001
+  nut_side: right
+  oobb_type: drill_guide
+  resolution: 128
+  run_scad: true
+  run_solidcraft: false
+  stl_only: true
+  taxonomy_1: oobb
+  taxonomy_2: tool
+  taxonomy_3: wood_working
+  taxonomy_4: drill
+  taxonomy_5: guide
+  taxonomy_6: 2_mm
+  taxonomy_7: 6_mm
+  taxonomy_8: 6_mm
+  thickness: 16
+oobb_type: drill_guide
+resolution: 128
+stl_only: true
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: tool
+taxonomy_3: wood_working
+taxonomy_4: drill
+taxonomy_5: guide
+taxonomy_6: 2_mm
+taxonomy_7: 6_mm
+taxonomy_8: 6_mm
+taxonomy_9: ''
+thickness: 16
