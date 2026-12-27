@@ -4,7 +4,7 @@
 <!-- workshop:start -->
 Locate a 2 mm drill bit inside a printed guide. The collar carries a side nut and the narrower end guides the bit.
 
-[Example design](parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/) · [Print project](parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/working.3mf) · [Print layout](parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/3dpr.stl) · [Offline guide](parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/assembly/assembly_instructions.html) · [Assembly PDF](parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/assembly/assembly_instructions.pdf) · [Browse sizes](navigation_oobb/)
+[Example design](parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/) · [Print project](parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/working.3mf) · [Print layout](parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/3dpr.stl) · [Open assembly guide](https://oomlout.github.io/oomlout_oobb_tool_wood_work_version_5/parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/assembly/assembly_instructions.html) · [Assembly PDF](parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/assembly/assembly_instructions.pdf) · [Browse sizes](navigation_oobb/)
 
 [![a drill collar on timber](showcase/in-use.jpg)](showcase/workshop.blend)
 
@@ -19,7 +19,7 @@ This drill guide fits around a smooth bit shank. A captive M3 nut slides in from
 
 | Size | Assembly | Print |
 | --- | --- | --- |
-| [2 mm bit / 6 × 6 mm guide](parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/) | [Open viewer](https://oomlout.github.io/oomlout_oobb_tool_wood_work_version_5/parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/assembly/assembly_instructions.html) · [Offline assembly guide (HTML)](parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/assembly/assembly_instructions.html) · [Full assembly guide (PDF)](parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/assembly/assembly_instructions.pdf) · [Parts list (CSV)](parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/assembly/parts.csv) | [3MF](parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/working.3mf) · [STL](parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/3dpr.stl) |
+| [2 mm bit / 6 × 6 mm guide](parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/) | [Open viewer](https://oomlout.github.io/oomlout_oobb_tool_wood_work_version_5/parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/assembly/assembly_instructions.html) · [Open assembly guide](https://oomlout.github.io/oomlout_oobb_tool_wood_work_version_5/parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/assembly/assembly_instructions.html) · [Full assembly guide (PDF)](parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/assembly/assembly_instructions.pdf) · [Parts list (CSV)](parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/assembly/parts.csv) | [3MF](parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/working.3mf) · [STL](parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/3dpr.stl) |
 
 [![Drill guide assembled and exploded](parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/3dpr_presentation.png)](parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/)
 

@@ -1,6 +1,7 @@
 # Edit descriptions and links here. Dimensions belong in the design records.
 # Project paths start at the root. Part and AI links start at parts/<full-id>/.
 project:
+  guide_site: https://oomlout.github.io/oomlout_oobb_tool_wood_work_version_5/
   title: OOBB woodworking tools
   featured: oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm
   purpose: Locate a 2 mm drill bit inside a printed guide. The collar carries a side nut and the narrower end guides
