@@ -45,7 +45,7 @@ for name in files:
 
 To rebuild from the editable definition, run `python action_make_all.py --filter oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm` from the repository root. This updates published files and can also refresh shared indexes.
 
-**Check the result** — Check the 16 mm overall height, 2.2 mm bore and nut slot. The M3 × 8 mm set screw needs to reach the bit.
+**Check the result** — Check the 16 mm overall height, 2.2 mm bore and nut slot. The M3 × 8 mm set screw needs to reach the bit. Check the bore on a stationary bit and the fit of the side nut. The guide projects 6 mm above the 10 mm collar.
 
 [Layout SCAD](3dpr.scad) · [Layout STL](3dpr.stl) · [Printer project](working.3mf) · [Plate assignments](plates.yaml) · [Assembly PDF](assembly/assembly_instructions.pdf) · [First of 1 indexed pieces](part_1/)
 <!-- workshop:end -->

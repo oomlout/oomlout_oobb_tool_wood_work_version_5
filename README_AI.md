@@ -45,13 +45,17 @@ for name in files:
 
 To rebuild from the editable definition, run `python action_make_all.py --filter oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm` from the repository root. This updates published files and can also refresh shared indexes.
 
-**Check the result** — Check the 16 mm overall height, 2.2 mm bore and nut slot. The M3 × 8 mm set screw needs to reach the bit.
+**Check the result** — Check the 16 mm overall height, 2.2 mm bore and nut slot. The M3 × 8 mm set screw needs to reach the bit. Check the bore on a stationary bit and the fit of the side nut. The guide projects 6 mm above the 10 mm collar.
 
 [Layout SCAD](parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/3dpr.scad) · [Layout STL](parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/3dpr.stl) · [Printer project](parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/working.3mf) · [Plate assignments](parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/plates.yaml) · [Assembly PDF](parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/assembly/assembly_instructions.pdf) · [First of 1 indexed pieces](parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/part_1/)
 
 ## Rebuild the documentation
 
-Edit the full-ID YAML in `config/part_details/` and preserve its taxonomy. Each design has its own `parts/<full-id>/README_AI.md`. Run `python working_showcase.py` to refresh the workshop sections and `python working_showcase.py --check` to detect drift. Run `python working_showcase.py --render` to rebuild the [Blender scene](showcase/workshop.blend).
+Edit the full-ID YAML in `config/part_details/` and preserve its taxonomy.
+
+Edit [working_ai.yaml](working_ai.yaml) for descriptions, links and individual design notes. The [templates](showcase/templates/) control the layout. Install the documentation dependencies with `python -m pip install -r showcase/requirements.txt`.
+
+Each design has its own `parts/<full-id>/README_AI.md`. Run `python working_showcase.py` to refresh the workshop sections and `python working_showcase.py --check` to detect drift. Run `python working_showcase.py --render` to rebuild the [Blender scene](showcase/workshop.blend).
 <!-- workshop:end -->
 
 - [2 mm bit / 6 × 6 mm guide](config/part_details/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/working.yaml)

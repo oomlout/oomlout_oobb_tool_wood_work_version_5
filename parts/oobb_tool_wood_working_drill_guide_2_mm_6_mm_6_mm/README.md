@@ -2,6 +2,10 @@
 # Drill guide for a 2 mm bit
 
 <!-- workshop:start -->
+[Offline assembly guide (HTML)](assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Print project](working.3mf) · [Print layout](3dpr.stl)
+
+**Before you print** — Check the bore on a stationary bit and the fit of the side nut. The guide projects 6 mm above the 10 mm collar.
+
 [Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
 <!-- workshop:end -->
 
