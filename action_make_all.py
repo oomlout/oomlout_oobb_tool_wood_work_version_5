@@ -32,3 +32,5 @@ if __name__ == "__main__":
     parser.add_argument("--slice", dest="slice_profiles", action="store_true")
     parser.add_argument("--filter", default="", help="Substring of the full taxonomy ID")
     main(**vars(parser.parse_args()))
+    import working_showcase
+    working_showcase.main(render=True)

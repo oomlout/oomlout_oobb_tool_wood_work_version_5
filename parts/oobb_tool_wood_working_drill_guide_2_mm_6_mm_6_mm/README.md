@@ -1,6 +1,10 @@
 <!-- oobb-wood:start -->
 # Drill guide for a 2 mm bit
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
+<!-- workshop:end -->
+
 The Ø6 mm guide projects 6 mm from a Ø20 × 10 mm collar. The final 0.5 mm tapers to Ø5 mm. The overall length is 16 mm.
 
 **2 mm bit / 6 × 6 mm guide** · [Open viewer](https://oomlout.github.io/oomlout_oobb_tool_wood_work_version_5/parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/assembly/assembly_instructions.html) · [Offline assembly guide (HTML)](assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Parts list (CSV)](assembly/parts.csv)

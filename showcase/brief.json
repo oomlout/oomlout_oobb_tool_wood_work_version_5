@@ -1,0 +1,57 @@
+{
+  "home": "README.md",
+  "id": "oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm",
+  "example": "a drill collar on timber",
+  "purpose": "Locate a 2 mm drill bit inside a printed guide. The collar carries a side nut and the narrower end guides the bit.",
+  "caption": "The collar sits on a timber sample beside a row of pilot marks. The bit, chuck and timber illustrate the setup.",
+  "check": "Check the bore on a stationary bit and the fit of the side nut. The guide projects 6 mm above the 10 mm collar.",
+  "verify": "Check the 16 mm overall height, 2.2 mm bore and nut slot. The M3 × 8 mm set screw needs to reach the bit.",
+  "edit": "Edit the full-ID YAML in `config/part_details/` and preserve its taxonomy.",
+  "source": "To rebuild from the editable definition, run `python action_make_all.py --filter {id}` from the repository root. This updates published files and can also refresh shared indexes.",
+  "photo": "",
+  "photo_path": null,
+  "links": [
+    [
+      "parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/",
+      "Example design"
+    ],
+    [
+      "parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/working.3mf",
+      "Print project"
+    ],
+    [
+      "parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/3dpr.stl",
+      "Print layout"
+    ],
+    [
+      "parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/assembly/assembly_instructions.html",
+      "Offline guide"
+    ],
+    [
+      "parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/assembly/assembly_instructions.pdf",
+      "Assembly PDF"
+    ],
+    [
+      "navigation_oobb/",
+      "Browse sizes"
+    ]
+  ],
+  "mode": "design",
+  "image": "showcase/in-use.jpg",
+  "scene": "showcase/workshop.blend",
+  "render": [
+    "blender",
+    "-b",
+    "--factory-startup",
+    "--disable-autoexec",
+    "--python-exit-code",
+    "1",
+    "-t",
+    "8",
+    "-P",
+    "showcase/studio.py"
+  ],
+  "credit": "[OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) · [OOMP hardware sources](showcase/SOURCES.md) · AI-generated CAD illustration. Check physical fit before use.",
+  "extra": [],
+  "exclude": []
+}

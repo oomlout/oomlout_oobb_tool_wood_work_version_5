@@ -1,6 +1,20 @@
 <!-- oobb-wood:start -->
 # OOBB woodworking tools
 
+<!-- workshop:start -->
+Locate a 2 mm drill bit inside a printed guide. The collar carries a side nut and the narrower end guides the bit.
+
+[Example design](parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/) · [Print project](parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/working.3mf) · [Print layout](parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/3dpr.stl) · [Offline guide](parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/assembly/assembly_instructions.html) · [Assembly PDF](parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/assembly/assembly_instructions.pdf) · [Browse sizes](navigation_oobb/)
+
+[![a drill collar on timber](showcase/in-use.jpg)](showcase/workshop.blend)
+
+*The collar sits on a timber sample beside a row of pilot marks. The bit, chuck and timber illustrate the setup.* [Open the Blender scene](showcase/workshop.blend) · [Rebuild this example](README_AI.md)
+
+**Before you print** — Check the bore on a stationary bit and the fit of the side nut. The guide projects 6 mm above the 10 mm collar.
+
+[OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) · [OOMP hardware sources](showcase/SOURCES.md) · AI-generated CAD illustration. Check physical fit before use.
+<!-- workshop:end -->
+
 This drill guide fits around a smooth bit shank. A captive M3 nut slides in from the side of the printed collar. A set screw reaches the shank through the adjacent round hole.
 
 | Size | Assembly | Print |

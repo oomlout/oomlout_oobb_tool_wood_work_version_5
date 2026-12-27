@@ -1,6 +1,59 @@
 <!-- oobb-wood:start -->
 # Build the OOBB woodworking tools
 
+<!-- workshop:start -->
+## Recreate the featured design
+
+[Design](parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/README.md) · [Part notes](parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/README_AI.md) · [Edit inputs](config/part_details/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/working.yaml) · [Resolved record](parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/working.yaml) · [Populated record](parts_source/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/working.yaml)
+
+Full ID `oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm`
+
+Input | Value
+---|---
+`drill_bit_size` | `2`
+`guide_size_diameter` | `6`
+`guide_depth` | `6`
+`collar_diameter` | `20`
+`collar_depth` | `10`
+`bevel_depth` | `0.5`
+`bevel_radius` | `0.5`
+`bit_clearance` | `0.2`
+`nut_side` | `right`
+`resolution` | `128`
+`set_screw_length` | `8`
+
+Run from the repository root with Python 3.12 and OpenSCAD on PATH. The output goes to `build/recreate/` under this ID. This exports the committed geometry. Use the source workflow below after changing parameters.
+
+```python
+from pathlib import Path
+import subprocess
+import shutil
+
+part = Path("parts") / "oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm"
+output = Path("build") / "recreate" / part.name
+output.mkdir(parents=True, exist_ok=True)
+cad = shutil.which("openscad")
+if not cad:
+    raise FileNotFoundError("OpenSCAD")
+files = ['3dpr.scad', 'part_1/3dpr.scad']
+for name in files:
+    dst = output / Path(name).with_suffix(".stl")
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    subprocess.run([cad, "-o", str(dst), str(part / name)], check=True)
+    assert dst.stat().st_size > 84, dst
+```
+
+To rebuild from the editable definition, run `python action_make_all.py --filter oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm` from the repository root. This updates published files and can also refresh shared indexes.
+
+**Check the result** — Check the 16 mm overall height, 2.2 mm bore and nut slot. The M3 × 8 mm set screw needs to reach the bit.
+
+[Layout SCAD](parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/3dpr.scad) · [Layout STL](parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/3dpr.stl) · [Printer project](parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/working.3mf) · [Plate assignments](parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/plates.yaml) · [Assembly PDF](parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/assembly/assembly_instructions.pdf) · [First of 1 indexed pieces](parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/part_1/)
+
+## Rebuild the documentation
+
+Edit the full-ID YAML in `config/part_details/` and preserve its taxonomy. Each design has its own `parts/<full-id>/README_AI.md`. Run `python working_showcase.py` to refresh the workshop sections and `python working_showcase.py --check` to detect drift. Run `python working_showcase.py --render` to rebuild the [Blender scene](showcase/workshop.blend).
+<!-- workshop:end -->
+
 - [2 mm bit / 6 × 6 mm guide](config/part_details/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/working.yaml)
 
 Edit a linked YAML file for the dimensions in millimetres. To add a size, copy its folder and change the last three fields of the folder ID to match the bit diameter, guide diameter and projection, in that order. Use underscores for decimal points. Append a call to `definition(identity="...")` in [declared_parts](working_oomp_populate.py). Keep a single entry per ID, since collar, bevel, clearance, screw length and nut side share that ID.
