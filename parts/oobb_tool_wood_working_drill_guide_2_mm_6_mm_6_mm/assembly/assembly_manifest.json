@@ -1,0 +1,356 @@
+{
+  "source_hashes": {
+    "working_3mf.py": "9a1470b4c7ab1ccacc11385a2b86e62b3f6cba67100f8080001332c9a584cdf6",
+    "working_action.py": "69bcb46c8f265c9f81f6cb11f1f8166bff5a5560d25433095e4e9b1c9d994d3f",
+    "working_assembly.py": "c707e65d3649c254dbeeccb129d3ff5e80a5aa808ba74bb2cf7b97d80d1b6d32",
+    "working_cad.py": "7075f9ca0a82793ef6594e6987269e665e056cc282a00d55779aeac84a02d650",
+    "working_delete.py": "6cbda3d6a8af04272d00231ac7a6f1abdc835642ee279c534351a287878f444b",
+    "working_fit.py": "6af23dddcbde8ef2422083aaebeacc2b5f1287a2e43962183e7f50ba718188ec",
+    "working_navigation.py": "a9c2de228c035eba50fdc65ab0450c48b27f4872c3cefbc93d55e749d178ad92",
+    "working_oomp.py": "bb72799ae8bcdaa4153246e0db6d267c6288310d86af4b5fa507d2a88f66c24e",
+    "working_oomp_populate.py": "2762fa9a8825b057e7b092093cdb1783fbe6b0f3d6d5624eadf437f7c95c9649",
+    "working_oomp_populate_extra_detail.py": "d5701837c5137d4794f9d68df23af3d1963e720eae96c8c762881f0538247a36",
+    "working_populate.py": "b6aaa7a2f14c0acc65bc474d3f5545bd09df72c98f1d9ff4eb761fc5274d2e04",
+    "working_presentation.py": "6add377a1c20b3291c64b1960eb7acbabc81c09eef9941eb2f6fb6f191c026f9",
+    "working_printed_pieces.py": "f328f641ec66866524e99db3796042ac84792d81d238743495af32ac6b2e7ed6",
+    "working_scad.py": "e66d7a55f6262a3d2e12d9dd2fb09d43186497b5c6692ccd2adcc7447bf5ad2b",
+    "working_solidcraft.py": "071e82936787e3d2e69d70b814341c4642e329c35dac67e43e71a9fdd35bbd41",
+    "working_svg.py": "2772262bbcc498aaf615a03042abcff0dd07e783c0c531cfaa8f825ba1c0db29",
+    "working_verify.py": "73c4bb5b73fb3858f64bb68c7b40f3bdc414e685e385105f92254fba3064a6ea",
+    "action_make_all.py": "f96efc339156469e0a7e495a9b55782668f8c35573fd9407f4f952a0d18f2208",
+    "working.py": "cc1cd6444cc9b1a06e7882b8cb28f182b76ebbf5bd2bd6135028166e6e102fcf",
+    "guide_catalogue.py": "77abe506d8731563ed28a28e9e930a7b8053802f810d52f167b880b65d687d45",
+    "oomp_labels.py": "5a30fbd4ab9be3597fb61661082be3aac1d9c2a879194afee2331295f8b3e5f1",
+    "bip_39_wordlist.txt": "2f5eed53a4727b4bf8880d8f3f199efc90e58503646d9ff8eff3a2ed3b24dbda",
+    "scad_help.py": "9b97f3fa1c37cd980a1d8cfcbca7871de752fbc4a65a72d42f864252b90eccd5",
+    "presentation/assembly_book_pages.py": "27b88518d3952c0c49505f22e83b645fd7ea8444160a0385e039877f92ab9369",
+    "presentation/assembly_book_sheets.py": "ff36d760000169882bcb188530487438b4a36861bfc907051a72f3f76759284b",
+    "presentation/assembly_booklet.py": "b7d54fb1db84909563ac3146d617533d131916a3e877ed9d711c45742766b93c",
+    "presentation/assembly_offline.py": "bcd02fa9fd5cc009bff9b0597f7c2c275eee419426af68500f744fcb3ecedbd5",
+    "presentation/assembly_viewer.py": "241473d24a1a1a589a09f52e0e0a72da1c607ca7c71a8d5105324f095543dae9",
+    "presentation/render_guide.py": "3308a464829e6210a47f585eaba05a1642a8df9bea4d183e5ef9646d5a92062c",
+    "presentation/assembly_viewer.html": "c901ad727cf12e0691f873818adcc3b70d8ac20b7f3a9bbb575bd6f6ac8aa590",
+    "source_file/assembly/oomlout-LOGO-unshaded-vector.svg": "f4e85602791944376889a7337718986695f4ee0fd99dfd3bf0ae73445ebdc3ef",
+    "source_file/print_profiles/default.3mf": "2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e",
+    "components/print_profiles/p1s_print_kit.py": "2acb6b1c0488749fcfdf2b62c8ee171f5b2dfe82cd97f0e7ad4f49d77a38d796",
+    "components/print_profiles/print_project_readmes.py": "0b8e1480cacfd293e571401771cc36abf45ec247b276529bec1055aa4c75e168",
+    "components/print_profiles/print_projects.py": "e6f3a20b9254cfab25ecb626c178a32d6a84cdff723415ba064bf91ac23ce0f7",
+    "components/print_profiles/project_summary.py": "10b831f4f0323a4fdb09322b499242d3d59f736d2e55728d34223688cf2add08",
+    "config/part_details/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/working.yaml": "64e33427318442d155dcbd3930e9702704cafe8ea4b0d7be728dded23d6e485a",
+    "parts_source/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/working.yaml": "63d2067d4096ff5963037e1b067eca3531dccb6a51844fb2ceeeec473e0a3d1f",
+    "parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/3dpr.stl": "d18e271fc7f70c886d8cc32d3b231cd4cd6d4f84806d85cf85601662c1a4eb50",
+    "parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/3dpr.scad": "4efd9e39ffe154e215d7a99f5dd800681e4fb3c33bf8de79a57ea5dd6820aa81",
+    "parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/working.yaml": "c8a19d7f4caff5cdf6057ca18b2cc7cb7e8b4f36d5b73136618507a76d296c47",
+    "parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/pieces.json": "e521f0526608e39fedfdb059d135bb52a1e1a7603fd4688de8c4da1a6a460f57",
+    "parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/working.3mf": "56f9c485fb199ebb05cc4d92170d95697fa357fa398d3ab98eee5b752e5057ce"
+  },
+  "configuration_title": "2 mm drill guide",
+  "style": {
+    "border": "000000",
+    "border_radius_mm": 3,
+    "border_width_pt": 3,
+    "columns": 2,
+    "component_border_width_pt": 1.1,
+    "font_body_pt": 7,
+    "font_code_pt": 6.4,
+    "font_url_prefix_pt": 4.8,
+    "gutter_mm": 4,
+    "margin_mm": 6,
+    "page_mm": [
+      297,
+      210
+    ],
+    "quantity_pt": 5.8,
+    "quantity_shift_mm": 1,
+    "rows": 2,
+    "thumbnail_height_mm": 8.5
+  },
+  "book": {
+    "cover_title": "2 mm drill guide",
+    "cover_subtitle": "\u00d86 mm guide / 6 mm projection / \u00d820 mm collar",
+    "project_name": "oomlout_oobb_tool_wood_work_version_5",
+    "viewer_url": "https://oomlout.github.io/oomlout_oobb_tool_wood_work_version_5/parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/assembly/assembly_instructions.html",
+    "holder_url": "https://github.com/oomlout/oomlout_oobb_tool_wood_work_version_5/tree/main/parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm",
+    "parts_title": "Parts",
+    "project_url": "https://github.com/oomlout/oomlout_oobb_tool_wood_work_version_5",
+    "logo_svg": "source_file/assembly/oomlout-LOGO-unshaded-vector.svg",
+    "logo_symbol_subpaths": 3,
+    "details_title": "Print and check the fit",
+    "details": [
+      "Print one guide at 100% with the broad collar face on the bed. Clear the bore, slot and screw hole.",
+      "The printed bore is \u00d82.2 mm. The grey cylinder represents only the smooth part of the drill bit.",
+      "1. Rest the collar on its broad face. Find the rectangular nut slot beside the round screw hole.",
+      "2. Keep two flats parallel to the bed. Slide the M3 nut into the slot until its thread lines up with the round hole.",
+      "3. Hold the nut in place. With the bit loose on the bench, slide its smooth 2 mm shank through the centre bore. Stop if it binds.",
+      "4. Start the M3 \u00d7 8 mm set screw through the round hole, socket facing out. Turn by hand until it touches the shank. Check that the nut stays seated.",
+      "Static fit check only. The printed fit, thread engagement and retention during rotation have not been tested."
+    ],
+    "summary_title": "Printed piece",
+    "hardware_title": "Bit and hardware",
+    "summary_view": "book_cover",
+    "signature_pages": 4,
+    "summary_step": true,
+    "viewer_layout": "a4-landscape-four-step",
+    "viewer_start": "page-01"
+  },
+  "parts": {
+    "guide": {
+      "index": 1,
+      "name": "2 mm drill guide",
+      "quantity": 1,
+      "key": "guide",
+      "step": 1,
+      "id": "oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/part_1",
+      "md5_6_alpha": "1n5r5z_1",
+      "short_url": "https://oom.lt/a/1n5r5z_1",
+      "short_label": "oom.lt/a/1n5r5z_1",
+      "links": {
+        "a": "https://oom.lt/a/1n5r5z_1",
+        "bip": "https://oom.lt/bip/claw_upper_flower_fantasy_1",
+        "md5": "https://oom.lt/md5/2a1de1_1",
+        "oomp": "https://oom.lt/oomp/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm_1"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_tool_wood_work_version_5/tree/main/parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/part_1",
+      "plate": 1,
+      "md5": "2a1de166298b1feaf02a877304173f2f",
+      "md5_url": "https://oom.lt/md5/2a1de1_1",
+      "oomp_url": "https://oom.lt/oomp/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm_1",
+      "bip_url": "https://oom.lt/bip/claw_upper_flower_fantasy_1"
+    },
+    "nut": {
+      "bip_39_4_word_underscore": "nasty_dog_guess_horse",
+      "catalogue": "oomlout_oomp_version_1_messy",
+      "id": "hardware_nut_m3",
+      "name": "M3 hex nut",
+      "quantity": 1,
+      "key": "nut",
+      "step": 2,
+      "md5": "632d2f1cf592d38bafebf6dcced02499",
+      "md5_6_alpha": "3vb5bz",
+      "short_label": "oom.lt/a/3vb5bz",
+      "short_url": "https://oom.lt/a/3vb5bz",
+      "bip_url": "https://oom.lt/bip/nasty_dog_guess_horse",
+      "identity_source": "https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/hardware_nut_m3"
+    },
+    "shank": {
+      "catalogue": "project",
+      "id": "reference_drill_shank_2_mm",
+      "name": "2 mm bit shank",
+      "quantity": 1,
+      "key": "shank",
+      "step": 3,
+      "md5": "58c2665930dadc82438e5fa4b7989e91",
+      "md5_6_alpha": "3godid",
+      "short_label": "oom.lt/a/3godid",
+      "short_url": "https://oom.lt/a/3godid",
+      "bip_url": "https://oom.lt/bip/flee_basket_north_giant",
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_tool_wood_work_version_5/tree/main/parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/assembly/reference_drill_shank_2_mm"
+    },
+    "screw": {
+      "catalogue": "oomp_hardware_screw_version_5",
+      "id": "hardware_screw_grub_hex_head_black_m3_diameter_8_mm_length",
+      "name": "M3 \u00d7 8 mm hex socket set screw",
+      "quantity": 1,
+      "key": "screw",
+      "step": 4,
+      "md5": "551db912684ed795be00b7792a07dbda",
+      "md5_6_alpha": "3bk55o",
+      "short_label": "oom.lt/a/3bk55o",
+      "short_url": "https://oom.lt/a/3bk55o",
+      "bip_url": "https://oom.lt/bip/fence_universe_duty_spatial",
+      "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_grub_hex_head_black_m3_diameter_8_mm_length"
+    }
+  },
+  "steps": [
+    {
+      "action": "Rest the collar on its broad face. Find the rectangular nut slot beside the round screw hole.",
+      "add": [
+        "guide"
+      ],
+      "title": "Identify the openings",
+      "number": 1,
+      "key": "step_01",
+      "loose_parts": {
+        "guide": 1
+      }
+    },
+    {
+      "action": "Keep two flats parallel to the bed. Slide the M3 nut into the slot until its thread lines up with the round hole.",
+      "add": [
+        "nut"
+      ],
+      "move": {
+        "nut": [
+          0,
+          -22.950000000000003,
+          0
+        ]
+      },
+      "title": "Slide the nut in sideways",
+      "number": 2,
+      "key": "step_02",
+      "loose_parts": {
+        "nut": 1
+      }
+    },
+    {
+      "action": "Hold the nut in place. With the bit loose on the bench, slide its smooth 2 mm shank through the centre bore. Stop if it binds.",
+      "add": [
+        "shank"
+      ],
+      "move": {
+        "shank": [
+          0,
+          0,
+          22
+        ]
+      },
+      "title": "Check the centre bore",
+      "number": 3,
+      "key": "step_03",
+      "loose_parts": {
+        "shank": 1
+      }
+    },
+    {
+      "action": "Start the M3 \u00d7 8 mm set screw through the round hole, socket facing out. Turn by hand until it touches the shank. Check that the nut stays seated.",
+      "add": [
+        "screw"
+      ],
+      "move": {
+        "screw": [
+          20.25,
+          0,
+          0
+        ]
+      },
+      "title": "Check screw reach",
+      "number": 4,
+      "key": "step_04",
+      "loose_parts": {
+        "screw": 1
+      }
+    }
+  ],
+  "printed_keys": [
+    "guide"
+  ],
+  "physical_item_count": 4,
+  "print_layout_sha256": "d18e271fc7f70c886d8cc32d3b231cd4cd6d4f84806d85cf85601662c1a4eb50",
+  "intersections_mm3": {
+    "guide_nut": 0.0,
+    "guide_shank": 0.0,
+    "guide_screw": 0.0,
+    "nut_shank": 0.0,
+    "nut_screw": 0.0,
+    "shank_screw": 0.0,
+    "nut_path": 0.0,
+    "shank_path": 0.0,
+    "screw_path": 0.0
+  },
+  "summary_inventory": {
+    "printed": [
+      {
+        "index": 1,
+        "name": "2 mm drill guide",
+        "quantity": 1,
+        "key": "guide",
+        "step": 1,
+        "id": "oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/part_1",
+        "md5_6_alpha": "1n5r5z_1",
+        "short_url": "https://oom.lt/a/1n5r5z_1",
+        "short_label": "oom.lt/a/1n5r5z_1",
+        "links": {
+          "a": "https://oom.lt/a/1n5r5z_1",
+          "bip": "https://oom.lt/bip/claw_upper_flower_fantasy_1",
+          "md5": "https://oom.lt/md5/2a1de1_1",
+          "oomp": "https://oom.lt/oomp/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm_1"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_tool_wood_work_version_5/tree/main/parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/part_1",
+        "plate": 1,
+        "md5": "2a1de166298b1feaf02a877304173f2f",
+        "md5_url": "https://oom.lt/md5/2a1de1_1",
+        "oomp_url": "https://oom.lt/oomp/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm_1",
+        "bip_url": "https://oom.lt/bip/claw_upper_flower_fantasy_1"
+      }
+    ],
+    "hardware": [
+      {
+        "bip_39_4_word_underscore": "nasty_dog_guess_horse",
+        "catalogue": "oomlout_oomp_version_1_messy",
+        "id": "hardware_nut_m3",
+        "name": "M3 hex nut",
+        "quantity": 1,
+        "key": "nut",
+        "step": 2,
+        "md5": "632d2f1cf592d38bafebf6dcced02499",
+        "md5_6_alpha": "3vb5bz",
+        "short_label": "oom.lt/a/3vb5bz",
+        "short_url": "https://oom.lt/a/3vb5bz",
+        "bip_url": "https://oom.lt/bip/nasty_dog_guess_horse",
+        "identity_source": "https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/hardware_nut_m3"
+      },
+      {
+        "catalogue": "project",
+        "id": "reference_drill_shank_2_mm",
+        "name": "2 mm bit shank",
+        "quantity": 1,
+        "key": "shank",
+        "step": 3,
+        "md5": "58c2665930dadc82438e5fa4b7989e91",
+        "md5_6_alpha": "3godid",
+        "short_label": "oom.lt/a/3godid",
+        "short_url": "https://oom.lt/a/3godid",
+        "bip_url": "https://oom.lt/bip/flee_basket_north_giant",
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_tool_wood_work_version_5/tree/main/parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/assembly/reference_drill_shank_2_mm"
+      },
+      {
+        "catalogue": "oomp_hardware_screw_version_5",
+        "id": "hardware_screw_grub_hex_head_black_m3_diameter_8_mm_length",
+        "name": "M3 \u00d7 8 mm hex socket set screw",
+        "quantity": 1,
+        "key": "screw",
+        "step": 4,
+        "md5": "551db912684ed795be00b7792a07dbda",
+        "md5_6_alpha": "3bk55o",
+        "short_label": "oom.lt/a/3bk55o",
+        "short_url": "https://oom.lt/a/3bk55o",
+        "bip_url": "https://oom.lt/bip/fence_universe_duty_spatial",
+        "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_grub_hex_head_black_m3_diameter_8_mm_length"
+      }
+    ]
+  },
+  "book_pages": [
+    {
+      "kind": "cover"
+    },
+    {
+      "kind": "details"
+    },
+    {
+      "kind": "parts"
+    },
+    {
+      "kind": "instructions",
+      "group": 0
+    },
+    {
+      "kind": "summary",
+      "number": 5
+    },
+    {
+      "kind": "spacer",
+      "title": "Build notes",
+      "ruling": "lines"
+    },
+    {
+      "kind": "spacer",
+      "title": "Sketches",
+      "ruling": "dots"
+    },
+    {
+      "kind": "back"
+    }
+  ],
+  "printed_piece_count": 1
+}

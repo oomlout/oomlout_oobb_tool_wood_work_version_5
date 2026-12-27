@@ -224,6 +224,23 @@ def create_generic(**kwargs):
     kwargs.setdefault("wait_for_completion", True)
     oomp.add_parts(ddict_parts, **kwargs)
 
+    from pathlib import Path
+    from guide_catalogue import PROJECT_URL
+    for part in ddict_parts:
+        if part.get("oobb_type") != "drill_guide":
+            continue
+        path = Path(part["directory"]) / "working.yaml"
+        data = yaml.safe_load(path.read_bytes())
+        if data["id"] != path.parent.name:
+            raise ValueError(f"Unexpected ID in {path}")
+        for field in ("link_github", "link_main", "link_redirect"):
+            data[field] = f"{PROJECT_URL}/tree/main/parts/{data['id']}"
+        for action in data["oomlout_ai_roboclick_1"]["actions"]:
+            template = Path(action["file_template"])
+            if template.is_absolute():
+                action["file_template"] = template.relative_to(Path.cwd()).as_posix()
+        path.write_text(yaml.safe_dump(data), encoding="utf-8")
+
     #dd file copy
     for part in ddict_parts:
         file_copies = part.get("file_copy", [])

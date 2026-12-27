@@ -1,0 +1,20 @@
+[
+  {
+    "parent": "oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm",
+    "index": 1,
+    "role": "guide",
+    "name": "2 mm drill guide",
+    "folder": "part_1",
+    "step": 1,
+    "links": {
+      "a": "https://oom.lt/a/1n5r5z_1",
+      "bip": "https://oom.lt/bip/claw_upper_flower_fantasy_1",
+      "md5": "https://oom.lt/md5/2a1de1_1",
+      "oomp": "https://oom.lt/oomp/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm_1"
+    },
+    "scad_sha256": "4efd9e39ffe154e215d7a99f5dd800681e4fb3c33bf8de79a57ea5dd6820aa81",
+    "stl_sha256": "d18e271fc7f70c886d8cc32d3b231cd4cd6d4f84806d85cf85601662c1a4eb50",
+    "png_sha256": "cc1a5fa660a6aed09edc8cb811485e8b6afe9820a41453458e743a1027cf5a5a",
+    "usage": "Print one guide with the broad face of the collar on the bed."
+  }
+]

@@ -1,2 +1,8 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+*.stl binary
+parts/*/assembly/*.csv text eol=lf
+parts/*/assembly/assembly_instructions.html text eol=lf
+bip_39_wordlist.txt text eol=lf
+*.3mf binary
+*.pdf binary

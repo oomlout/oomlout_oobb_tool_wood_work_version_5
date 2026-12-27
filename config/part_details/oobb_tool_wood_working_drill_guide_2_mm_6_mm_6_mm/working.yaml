@@ -1,0 +1,12 @@
+# Millimetres. The folder ID ends with bit diameter, guide diameter and projection.
+drill_bit_size: 2
+guide_size_diameter: 6
+guide_depth: 6
+collar_diameter: 20
+collar_depth: 10
+bevel_depth: 0.5
+bevel_radius: 0.5
+bit_clearance: 0.2
+nut_side: right
+resolution: 128
+set_screw_length: 8

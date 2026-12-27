@@ -10,6 +10,22 @@ import working_scad
 ###### utilities
 
 
+def order_facets(path):
+    """Ignore CGAL traversal order so a rebuild keeps the same print hashes."""
+    data = path.read_bytes()
+    count = int.from_bytes(data[80:84], "little")
+    if not count or len(data) != 84 + count * 50:
+        raise ValueError(f"Invalid binary STL {path}")
+    faces = []
+    for start in range(84, len(data), 50):
+        face = data[start:start + 50]
+        vertices = face[12:48]
+        # Only cycle the starting vertex, preserving triangle winding.
+        ordered = min(vertices[i:] + vertices[:i] for i in (0, 12, 24))
+        faces.append(face[:12] + ordered + face[48:])
+    path.write_bytes(data[:84] + b"".join(sorted(faces)))
+
+
 def cleanup_raw_scad_artifacts(folder):
     if not folder or not os.path.isdir(folder):
         return
@@ -266,6 +282,7 @@ def make_scad_generic(part):
             # CGAL merges the coincident flats of the nut and loading slot.
             subprocess.run(["openscad", "--backend", "CGAL", "--export-format", "binstl",
                             "-o", f"{folder}/{mode}.stl", scad_file], check=True)
+            order_facets(Path(folder) / f"{mode}.stl")
         
 
 
@@ -277,8 +294,7 @@ def make_scad_generic(part):
         kwargs_new.pop("save_type","")
         part_new["kwargs"] = kwargs_new
         import os
-        cwd = os.getcwd()
-        part_new["project_name"] = cwd
+        part_new["project_name"] = Path.cwd().name
         part_new["id_oobb"] = thing["id"]
         #part_new["thing"] = thing
         part_new.pop("thing", "")
@@ -292,8 +308,7 @@ def make_scad_generic(part):
         kwargs_new.pop("save_type","")
         part_new["kwargs"] = kwargs_new
         import os
-        cwd = os.getcwd()
-        part_new["project_name"] = cwd
+        part_new["project_name"] = Path.cwd().name
         part_new["id_oobb"] = thing["id"]
         part_new["thing"] = thing
         yaml.dump(part_new, file)

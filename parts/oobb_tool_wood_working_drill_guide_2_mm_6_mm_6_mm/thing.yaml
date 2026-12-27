@@ -1,3 +1,79 @@
+assembly_details:
+  inventory:
+    guide:
+      index: 1
+      name: 2 mm drill guide
+      quantity: 1
+    nut:
+      bip_39_4_word_underscore: nasty_dog_guess_horse
+      catalogue: oomlout_oomp_version_1_messy
+      id: hardware_nut_m3
+      name: M3 hex nut
+      quantity: 1
+    screw:
+      catalogue: oomp_hardware_screw_version_5
+      id: hardware_screw_grub_hex_head_black_m3_diameter_8_mm_length
+      name: "M3 \xD7 8 mm hex socket set screw"
+      quantity: 1
+    shank:
+      catalogue: project
+      id: reference_drill_shank_2_mm
+      name: 2 mm bit shank
+      quantity: 1
+  steps:
+  - action: Rest the collar on its broad face. Find the rectangular nut slot beside
+      the round screw hole.
+    add:
+    - guide
+    title: Identify the openings
+  - action: Keep two flats parallel to the bed. Slide the M3 nut into the slot until
+      its thread lines up with the round hole.
+    add:
+    - nut
+    move:
+      nut:
+      - 0
+      - -22.950000000000003
+      - 0
+    title: Slide the nut in sideways
+  - action: Hold the nut in place. With the bit loose on the bench, slide its smooth
+      2 mm shank through the centre bore. Stop if it binds.
+    add:
+    - shank
+    move:
+      shank:
+      - 0
+      - 0
+      - 22
+    title: Check the centre bore
+  - action: "Start the M3 \xD7 8 mm set screw through the round hole, socket facing\
+      \ out. Turn by hand until it touches the shank. Check that the nut stays seated."
+    add:
+    - screw
+    move:
+      screw:
+      - 20.25
+      - 0
+      - 0
+    title: Check screw reach
+  style:
+    border: '000000'
+    border_radius_mm: 3
+    border_width_pt: 3
+    columns: 2
+    component_border_width_pt: 1.1
+    font_body_pt: 7
+    font_code_pt: 6.4
+    font_url_prefix_pt: 4.8
+    gutter_mm: 4
+    margin_mm: 6
+    page_mm:
+    - 297
+    - 210
+    quantity_pt: 5.8
+    quantity_shift_mm: 1
+    rows: 2
+    thumbnail_height_mm: 8.5
 bevel_depth: 0.5
 bevel_radius: 0.5
 bip_39_2_word_array:
@@ -13,6 +89,14 @@ bip_39_3_word_array:
 bip_39_3_word_no_space: clawupperflower
 bip_39_3_word_space: claw upper flower
 bip_39_3_word_underscore: claw_upper_flower
+bip_39_4_word_array:
+- claw
+- upper
+- flower
+- fantasy
+bip_39_4_word_no_space: clawupperflowerfantasy
+bip_39_4_word_space: claw upper flower fantasy
+bip_39_4_word_underscore: claw_upper_flower_fantasy
 bip_39_full_array:
 - claw
 - upper
@@ -35,6 +119,7 @@ collar_depth: 10
 collar_diameter: 20
 directory: parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm
 drill_bit_size: 2
+filter: ''
 guide_depth: 6
 guide_size_diameter: 6
 id: oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm
@@ -61,6 +146,7 @@ kwargs:
   oomp_run: true
   overwrite: true
   resolution: 128
+  set_screw_length: 8
   stl_only: true
   taxonomy_1: oobb
   taxonomy_2: tool
@@ -72,17 +158,18 @@ kwargs:
   taxonomy_8: 6_mm
   thickness: 16
   typ: all
-link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm
-link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm
-link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm
+link_github: https://github.com/oomlout/oomlout_oobb_tool_wood_work_version_5/tree/main/parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm
+link_main: https://github.com/oomlout/oomlout_oobb_tool_wood_work_version_5/tree/main/parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm
+link_redirect: https://github.com/oomlout/oomlout_oobb_tool_wood_work_version_5/tree/main/parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm
 md5: 2a1de166298b1feaf02a877304173f2f
 md5_10: 2a1de16629
 md5_10_upper: 2A1DE16629
 md5_5: 2a1de
 md5_5_upper: 2A1DE
 md5_6: 2a1de1
-md5_6_alpha: 1n5r5
-md5_6_alpha_upper: 1N5R5
+md5_6_alpha: 1n5r5z
+md5_6_alpha_legacy: 1n5r5
+md5_6_alpha_upper: 1N5R5Z
 md5_6_upper: 2A1DE1
 modes: &id001
 - 3dpr
@@ -110,6 +197,7 @@ oobb_details:
   resolution: 128
   run_scad: true
   run_solidcraft: false
+  set_screw_length: 8
   stl_only: true
   taxonomy_1: oobb
   taxonomy_2: tool
@@ -129,6 +217,83 @@ oomlout_ai_roboclick_1:
     convert_to_pdf: false
     convert_to_png: false
     dict_data:
+      assembly_details:
+        inventory:
+          guide:
+            index: 1
+            name: 2 mm drill guide
+            quantity: 1
+          nut:
+            bip_39_4_word_underscore: nasty_dog_guess_horse
+            catalogue: oomlout_oomp_version_1_messy
+            id: hardware_nut_m3
+            name: M3 hex nut
+            quantity: 1
+          screw:
+            catalogue: oomp_hardware_screw_version_5
+            id: hardware_screw_grub_hex_head_black_m3_diameter_8_mm_length
+            name: "M3 \xD7 8 mm hex socket set screw"
+            quantity: 1
+          shank:
+            catalogue: project
+            id: reference_drill_shank_2_mm
+            name: 2 mm bit shank
+            quantity: 1
+        steps:
+        - action: Rest the collar on its broad face. Find the rectangular nut slot
+            beside the round screw hole.
+          add:
+          - guide
+          title: Identify the openings
+        - action: Keep two flats parallel to the bed. Slide the M3 nut into the slot
+            until its thread lines up with the round hole.
+          add:
+          - nut
+          move:
+            nut:
+            - 0
+            - -22.950000000000003
+            - 0
+          title: Slide the nut in sideways
+        - action: Hold the nut in place. With the bit loose on the bench, slide its
+            smooth 2 mm shank through the centre bore. Stop if it binds.
+          add:
+          - shank
+          move:
+            shank:
+            - 0
+            - 0
+            - 22
+          title: Check the centre bore
+        - action: "Start the M3 \xD7 8 mm set screw through the round hole, socket\
+            \ facing out. Turn by hand until it touches the shank. Check that the\
+            \ nut stays seated."
+          add:
+          - screw
+          move:
+            screw:
+            - 20.25
+            - 0
+            - 0
+          title: Check screw reach
+        style:
+          border: '000000'
+          border_radius_mm: 3
+          border_width_pt: 3
+          columns: 2
+          component_border_width_pt: 1.1
+          font_body_pt: 7
+          font_code_pt: 6.4
+          font_url_prefix_pt: 4.8
+          gutter_mm: 4
+          margin_mm: 6
+          page_mm:
+          - 297
+          - 210
+          quantity_pt: 5.8
+          quantity_shift_mm: 1
+          rows: 2
+          thumbnail_height_mm: 8.5
       bevel_depth: 0.5
       bevel_radius: 0.5
       bit_clearance: 0.2
@@ -161,6 +326,7 @@ oomlout_ai_roboclick_1:
         resolution: 128
         run_scad: true
         run_solidcraft: false
+        set_screw_length: 8
         stl_only: true
         taxonomy_1: oobb
         taxonomy_2: tool
@@ -173,6 +339,7 @@ oomlout_ai_roboclick_1:
         thickness: 16
       oobb_type: drill_guide
       resolution: 128
+      set_screw_length: 8
       stl_only: true
       taxonomy_1: oobb
       taxonomy_10: ''
@@ -194,13 +361,14 @@ oomlout_ai_roboclick_1:
     dict_data_files: {}
     dict_data_files_exists: {}
     file_output: label_oomp.svg
-    file_template: C:\gh\oomlout_oobb_tool_wood_work_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+    file_template: source_file/template_jinja/template_jinja_label_oomlout_76_2_mm_50_8_mm/working.svg.j2
     search_and_replace: []
   file_test: ''
   retries_until_complete: 0
 oomp_key: oomp_oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm
-project_name: C:\gh\oomlout_oobb_tool_wood_work_version_5
+project_name: oomlout_oobb_tool_wood_work_version_5
 resolution: 128
+set_screw_length: 8
 stl_only: true
 taxonomy_1: oobb
 taxonomy_10: ''
@@ -331,6 +499,82 @@ taxonomy_8_upper_length_5: 6_MM
 taxonomy_9: ''
 thickness: 16
 thing:
+  assembly_details:
+    inventory:
+      guide:
+        index: 1
+        name: 2 mm drill guide
+        quantity: 1
+      nut:
+        bip_39_4_word_underscore: nasty_dog_guess_horse
+        catalogue: oomlout_oomp_version_1_messy
+        id: hardware_nut_m3
+        name: M3 hex nut
+        quantity: 1
+      screw:
+        catalogue: oomp_hardware_screw_version_5
+        id: hardware_screw_grub_hex_head_black_m3_diameter_8_mm_length
+        name: "M3 \xD7 8 mm hex socket set screw"
+        quantity: 1
+      shank:
+        catalogue: project
+        id: reference_drill_shank_2_mm
+        name: 2 mm bit shank
+        quantity: 1
+    steps:
+    - action: Rest the collar on its broad face. Find the rectangular nut slot beside
+        the round screw hole.
+      add:
+      - guide
+      title: Identify the openings
+    - action: Keep two flats parallel to the bed. Slide the M3 nut into the slot until
+        its thread lines up with the round hole.
+      add:
+      - nut
+      move:
+        nut:
+        - 0
+        - -22.950000000000003
+        - 0
+      title: Slide the nut in sideways
+    - action: Hold the nut in place. With the bit loose on the bench, slide its smooth
+        2 mm shank through the centre bore. Stop if it binds.
+      add:
+      - shank
+      move:
+        shank:
+        - 0
+        - 0
+        - 22
+      title: Check the centre bore
+    - action: "Start the M3 \xD7 8 mm set screw through the round hole, socket facing\
+        \ out. Turn by hand until it touches the shank. Check that the nut stays seated."
+      add:
+      - screw
+      move:
+        screw:
+        - 20.25
+        - 0
+        - 0
+      title: Check screw reach
+    style:
+      border: '000000'
+      border_radius_mm: 3
+      border_width_pt: 3
+      columns: 2
+      component_border_width_pt: 1.1
+      font_body_pt: 7
+      font_code_pt: 6.4
+      font_url_prefix_pt: 4.8
+      gutter_mm: 4
+      margin_mm: 6
+      page_mm:
+      - 297
+      - 210
+      quantity_pt: 5.8
+      quantity_shift_mm: 1
+      rows: 2
+      thumbnail_height_mm: 8.5
   bevel_depth: 0.5
   bevel_radius: 0.5
   bip_39_2_word_array:
@@ -346,6 +590,14 @@ thing:
   bip_39_3_word_no_space: clawupperflower
   bip_39_3_word_space: claw upper flower
   bip_39_3_word_underscore: claw_upper_flower
+  bip_39_4_word_array:
+  - claw
+  - upper
+  - flower
+  - fantasy
+  bip_39_4_word_no_space: clawupperflowerfantasy
+  bip_39_4_word_space: claw upper flower fantasy
+  bip_39_4_word_underscore: claw_upper_flower_fantasy
   bip_39_full_array:
   - claw
   - upper
@@ -693,6 +945,7 @@ thing:
   description_main: 16_mm_depth
   directory: parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm
   drill_bit_size: 2
+  filter: ''
   guide_depth: 6
   guide_size_diameter: 6
   id: oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm
@@ -719,6 +972,7 @@ thing:
     overwrite: true
     resolution: 128
     save_type: all
+    set_screw_length: 8
     stl_only: true
     taxonomy_1: oobb
     taxonomy_2: tool
@@ -730,9 +984,9 @@ thing:
     taxonomy_8: 6_mm
     thickness: 16
     typ: all
-  link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm
-  link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm
-  link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm
+  link_github: https://github.com/oomlout/oomlout_oobb_tool_wood_work_version_5/tree/main/parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm
+  link_main: https://github.com/oomlout/oomlout_oobb_tool_wood_work_version_5/tree/main/parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm
+  link_redirect: https://github.com/oomlout/oomlout_oobb_tool_wood_work_version_5/tree/main/parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm
   manufacturer: ''
   md5: 2a1de166298b1feaf02a877304173f2f
   md5_10: 2a1de16629
@@ -740,8 +994,9 @@ thing:
   md5_5: 2a1de
   md5_5_upper: 2A1DE
   md5_6: 2a1de1
-  md5_6_alpha: 1n5r5
-  md5_6_alpha_upper: 1N5R5
+  md5_6_alpha: 1n5r5z
+  md5_6_alpha_legacy: 1n5r5
+  md5_6_alpha_upper: 1N5R5Z
   md5_6_upper: 2A1DE1
   modes: &id006
   - 3dpr
@@ -771,6 +1026,7 @@ thing:
     resolution: 128
     run_scad: true
     run_solidcraft: false
+    set_screw_length: 8
     stl_only: true
     taxonomy_1: oobb
     taxonomy_2: tool
@@ -790,6 +1046,83 @@ thing:
       convert_to_pdf: false
       convert_to_png: false
       dict_data:
+        assembly_details:
+          inventory:
+            guide:
+              index: 1
+              name: 2 mm drill guide
+              quantity: 1
+            nut:
+              bip_39_4_word_underscore: nasty_dog_guess_horse
+              catalogue: oomlout_oomp_version_1_messy
+              id: hardware_nut_m3
+              name: M3 hex nut
+              quantity: 1
+            screw:
+              catalogue: oomp_hardware_screw_version_5
+              id: hardware_screw_grub_hex_head_black_m3_diameter_8_mm_length
+              name: "M3 \xD7 8 mm hex socket set screw"
+              quantity: 1
+            shank:
+              catalogue: project
+              id: reference_drill_shank_2_mm
+              name: 2 mm bit shank
+              quantity: 1
+          steps:
+          - action: Rest the collar on its broad face. Find the rectangular nut slot
+              beside the round screw hole.
+            add:
+            - guide
+            title: Identify the openings
+          - action: Keep two flats parallel to the bed. Slide the M3 nut into the
+              slot until its thread lines up with the round hole.
+            add:
+            - nut
+            move:
+              nut:
+              - 0
+              - -22.950000000000003
+              - 0
+            title: Slide the nut in sideways
+          - action: Hold the nut in place. With the bit loose on the bench, slide
+              its smooth 2 mm shank through the centre bore. Stop if it binds.
+            add:
+            - shank
+            move:
+              shank:
+              - 0
+              - 0
+              - 22
+            title: Check the centre bore
+          - action: "Start the M3 \xD7 8 mm set screw through the round hole, socket\
+              \ facing out. Turn by hand until it touches the shank. Check that the\
+              \ nut stays seated."
+            add:
+            - screw
+            move:
+              screw:
+              - 20.25
+              - 0
+              - 0
+            title: Check screw reach
+          style:
+            border: '000000'
+            border_radius_mm: 3
+            border_width_pt: 3
+            columns: 2
+            component_border_width_pt: 1.1
+            font_body_pt: 7
+            font_code_pt: 6.4
+            font_url_prefix_pt: 4.8
+            gutter_mm: 4
+            margin_mm: 6
+            page_mm:
+            - 297
+            - 210
+            quantity_pt: 5.8
+            quantity_shift_mm: 1
+            rows: 2
+            thumbnail_height_mm: 8.5
         bevel_depth: 0.5
         bevel_radius: 0.5
         bit_clearance: 0.2
@@ -822,6 +1155,7 @@ thing:
           resolution: 128
           run_scad: true
           run_solidcraft: false
+          set_screw_length: 8
           stl_only: true
           taxonomy_1: oobb
           taxonomy_2: tool
@@ -834,6 +1168,7 @@ thing:
           thickness: 16
         oobb_type: drill_guide
         resolution: 128
+        set_screw_length: 8
         stl_only: true
         taxonomy_1: oobb
         taxonomy_10: ''
@@ -855,13 +1190,14 @@ thing:
       dict_data_files: {}
       dict_data_files_exists: {}
       file_output: label_oomp.svg
-      file_template: C:\gh\oomlout_oobb_tool_wood_work_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+      file_template: source_file/template_jinja/template_jinja_label_oomlout_76_2_mm_50_8_mm/working.svg.j2
       search_and_replace: []
     file_test: ''
     retries_until_complete: 0
   oomp_key: oomp_oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm
   part_number: ''
   resolution: 128
+  set_screw_length: 8
   short_name: ''
   size: default_drill_guide
   stl_only: true

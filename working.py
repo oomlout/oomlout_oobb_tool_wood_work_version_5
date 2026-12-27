@@ -25,6 +25,7 @@ def main(**kwargs):
 
 def run(**kwargs):
 
+    slice_profiles = kwargs.pop("slice_profiles", False)
     run_presentation = kwargs.pop("run_presentation", False)
     import working_cad
     selected_solidcraft = working_cad.solidcraft_mode(kwargs.get("run_solidcraft", False))
@@ -78,7 +79,7 @@ def run(**kwargs):
 
     if run_presentation:
         import working_presentation
-        working_presentation.main(**kwargs_2)
+        working_presentation.main(slice_profiles=slice_profiles, **kwargs_2)
 
 
 

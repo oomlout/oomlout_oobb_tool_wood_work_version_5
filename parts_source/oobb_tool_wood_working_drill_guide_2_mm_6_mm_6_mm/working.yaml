@@ -1,3 +1,79 @@
+assembly_details:
+  inventory:
+    guide:
+      index: 1
+      name: 2 mm drill guide
+      quantity: 1
+    nut:
+      bip_39_4_word_underscore: nasty_dog_guess_horse
+      catalogue: oomlout_oomp_version_1_messy
+      id: hardware_nut_m3
+      name: M3 hex nut
+      quantity: 1
+    screw:
+      catalogue: oomp_hardware_screw_version_5
+      id: hardware_screw_grub_hex_head_black_m3_diameter_8_mm_length
+      name: M3 × 8 mm hex socket set screw
+      quantity: 1
+    shank:
+      catalogue: project
+      id: reference_drill_shank_2_mm
+      name: 2 mm bit shank
+      quantity: 1
+  steps:
+  - action: Rest the collar on its broad face. Find the rectangular nut slot beside
+      the round screw hole.
+    add:
+    - guide
+    title: Identify the openings
+  - action: Keep two flats parallel to the bed. Slide the M3 nut into the slot until
+      its thread lines up with the round hole.
+    add:
+    - nut
+    move:
+      nut:
+      - 0
+      - -22.950000000000003
+      - 0
+    title: Slide the nut in sideways
+  - action: Hold the nut in place. With the bit loose on the bench, slide its smooth
+      2 mm shank through the centre bore. Stop if it binds.
+    add:
+    - shank
+    move:
+      shank:
+      - 0
+      - 0
+      - 22
+    title: Check the centre bore
+  - action: Start the M3 × 8 mm set screw through the round hole, socket facing out.
+      Turn by hand until it touches the shank. Check that the nut stays seated.
+    add:
+    - screw
+    move:
+      screw:
+      - 20.25
+      - 0
+      - 0
+    title: Check screw reach
+  style:
+    border: '000000'
+    border_radius_mm: 3
+    border_width_pt: 3
+    columns: 2
+    component_border_width_pt: 1.1
+    font_body_pt: 7
+    font_code_pt: 6.4
+    font_url_prefix_pt: 4.8
+    gutter_mm: 4
+    margin_mm: 6
+    page_mm:
+    - 297
+    - 210
+    quantity_pt: 5.8
+    quantity_shift_mm: 1
+    rows: 2
+    thumbnail_height_mm: 8.5
 bevel_depth: 0.5
 bevel_radius: 0.5
 bit_clearance: 0.2
@@ -25,6 +101,7 @@ oobb_details:
   resolution: 128
   run_scad: true
   run_solidcraft: false
+  set_screw_length: 8
   stl_only: true
   taxonomy_1: oobb
   taxonomy_2: tool
@@ -37,6 +114,7 @@ oobb_details:
   thickness: 16
 oobb_type: drill_guide
 resolution: 128
+set_screw_length: 8
 stl_only: true
 taxonomy_1: oobb
 taxonomy_10: ''

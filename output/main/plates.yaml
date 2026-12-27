@@ -1,0 +1,62 @@
+project: OOBB woodworking tools
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 1
+files:
+- file: working.3mf
+  sha256: 74b3ac813ec23aac65208d2aa478084127f7464c46cd1f9ef63c5dc7156c2340
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm
+    name: 2 mm bit / 6 × 6 mm guide
+    source_stls:
+    - parts/oobb_tool_wood_working_drill_guide_2_mm_6_mm_6_mm/3dpr.stl
+    source_sha256:
+    - d18e271fc7f70c886d8cc32d3b231cd4cd6d4f84806d85cf85601662c1a4eb50
+    objects:
+    - name: Drill guide
+      filament: 1
+    printed_pieces: 1
+    notes: Broad collar down. Keep the centre bore and both side openings clear.
+makerworld:
+  design_type: Original
+  model_name: OOBB woodworking tools
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#000000'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+  material: PLA
+  print_profiles:
+  - file: working.3mf
+    name: OOBB woodworking tools · 1
+    description: Catalogue plate 1. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+format: oobb-print-projects-v1
+scope: catalogue
+template: source_file/print_profiles/default.3mf
+template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
+slice_validation:
+- file: working.3mf
+  sha256: 74b3ac813ec23aac65208d2aa478084127f7464c46cd1f9ef63c5dc7156c2340
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 332599
+    warnings: ''
